@@ -1,8 +1,10 @@
 Welcome to the Vindhastigheds-code:
 
 koden er 
-
-
+1
+1
+1
+1
 
 namespace Vindhastighedskonverter
 {
@@ -59,21 +61,7 @@ namespace Vindhastighedskonverter
                 }
 
 }
-			//Console.Clear();
-			//Console.WriteLine("Hvilken enhed vil du konvertere til? ");
-			//Console.WriteLine("1. m/s");
-			//Console.WriteLine("2. km/h");
-			//Console.WriteLine("3. mph");
-			//Console.WriteLine("4. knots");
-			//menu2 = Console.ReadLine();
-
-
-
-			/*
-			Console.WriteLine(valg1);
-			Console.WriteLine(valg2);
-			Console.WriteLine($"Hastigheden er {SpeedOut}");
-		*/
+			
 
 
 			backtop = false;
