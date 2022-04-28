@@ -1,10 +1,7 @@
 Welcome to the Vindhastigheds-code:
 
 koden er 
-1
-1
-1
-1
+
 
 namespace Vindhastighedskonverter
 {
