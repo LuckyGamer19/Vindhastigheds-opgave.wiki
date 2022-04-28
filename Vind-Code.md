@@ -1,5 +1,9 @@
 Welcome to the Vindhastigheds-code:
 
+koden er 
+
+
+
 namespace Vindhastighedskonverter
 {
 	internal class Program
